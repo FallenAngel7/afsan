@@ -1,0 +1,6 @@
+.theme-switcher { position: relative; flex: none; }
+.theme-options { position: absolute; inset-block-start: calc(100% + 10px); inset-inline-end: 0; z-index: 30; width: 220px; padding: 8px; border-radius: 12px; }
+.theme-options-title { padding: 7px 10px 9px; color: var(--muted); font-size: 11px; font-weight: 600; }
+.theme-option { display: flex; align-items: center; width: 100%; gap: 10px; padding: 9px 10px; border: 1px solid transparent; border-radius: 8px; text-align: right; color: var(--text); }
+.theme-option > span:nth-child(2) { flex: 1; }.theme-option svg { color: var(--accent); }
+.theme-swatches { display: flex; direction: ltr; }.theme-swatches i { width: 15px; height: 15px; border: 1px solid #ffffff66; border-radius: 50%; }.theme-swatches i + i { margin-left: -4px; }

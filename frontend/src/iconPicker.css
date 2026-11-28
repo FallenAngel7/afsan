@@ -1,0 +1,34 @@
+.icon-picker { display: grid; gap: 8px; }
+.icon-picker-header {
+  display: flex; align-items: center; justify-content: space-between; gap: 10px;
+}
+.icon-picker-header label { margin: 0; }
+.icon-picker-preview {
+  display: grid; place-items: center; width: 34px; height: 34px; border-radius: 8px;
+  border: 1px solid var(--border); background: var(--surface); color: var(--accent);
+}
+.icon-picker-search {
+  display: flex; align-items: center; gap: 8px; padding: 0 10px;
+  border: 1px solid var(--border); border-radius: 8px; background: var(--surface);
+}
+.icon-picker-search input {
+  flex: 1; min-width: 0; border: 0; background: transparent; color: inherit; font: inherit;
+  padding-block: 8px; outline: none;
+}
+.icon-picker-grid {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(40px, 1fr)); gap: 6px;
+  max-height: 168px; overflow: auto; padding: 6px; border: 1px solid var(--border);
+  border-radius: 10px; background: var(--panel);
+}
+.icon-picker-option {
+  display: grid; place-items: center; aspect-ratio: 1; border-radius: 8px;
+  border: 1px solid transparent; background: transparent; color: var(--muted); cursor: pointer;
+}
+.icon-picker-option:hover { color: var(--text); background: var(--hover); }
+.icon-picker-option[aria-selected="true"] {
+  color: var(--accent); background: var(--active);
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+}
+.icon-picker-empty {
+  grid-column: 1 / -1; margin: 0; padding: 12px; text-align: center; color: var(--muted); font-size: .9rem;
+}

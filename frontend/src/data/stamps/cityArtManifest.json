@@ -1,0 +1,322 @@
+{
+  "cottage-thatched": {
+    "width": 305,
+    "height": 271
+  },
+  "townhouse-stone": {
+    "width": 232,
+    "height": 328
+  },
+  "house-l-shaped": {
+    "width": 334,
+    "height": 305
+  },
+  "house-courtyard": {
+    "width": 348,
+    "height": 284
+  },
+  "row-houses": {
+    "width": 374,
+    "height": 353
+  },
+  "noble-manor": {
+    "width": 369,
+    "height": 349
+  },
+  "rustic-hut": {
+    "width": 328,
+    "height": 277
+  },
+  "stone-warehouse": {
+    "width": 333,
+    "height": 307
+  },
+  "blacksmith-forge": {
+    "width": 331,
+    "height": 361
+  },
+  "bakery-oven": {
+    "width": 351,
+    "height": 297
+  },
+  "windmill": {
+    "width": 250,
+    "height": 354
+  },
+  "watermill": {
+    "width": 318,
+    "height": 352
+  },
+  "barn-stables": {
+    "width": 402,
+    "height": 327
+  },
+  "market-arcade": {
+    "width": 351,
+    "height": 307
+  },
+  "small-chapel": {
+    "width": 268,
+    "height": 326
+  },
+  "ruined-house": {
+    "width": 325,
+    "height": 300
+  },
+  "grand-castle": {
+    "width": 499,
+    "height": 512
+  },
+  "mini-castle": {
+    "width": 408,
+    "height": 404
+  },
+  "city-gatehouse": {
+    "width": 404,
+    "height": 473
+  },
+  "watchtower": {
+    "width": 207,
+    "height": 444
+  },
+  "wall-straight": {
+    "width": 477,
+    "height": 397
+  },
+  "wall-corner": {
+    "width": 498,
+    "height": 368
+  },
+  "grand-library": {
+    "width": 448,
+    "height": 488
+  },
+  "wizard-tower": {
+    "width": 245,
+    "height": 511
+  },
+  "temple": {
+    "width": 509,
+    "height": 499
+  },
+  "tavern-inn": {
+    "width": 493,
+    "height": 400
+  },
+  "guildhall": {
+    "width": 427,
+    "height": 471
+  },
+  "central-plaza": {
+    "width": 422,
+    "height": 248
+  },
+  "market-square": {
+    "width": 508,
+    "height": 371
+  },
+  "stone-bridge": {
+    "width": 485,
+    "height": 315
+  },
+  "town-well": {
+    "width": 241,
+    "height": 319
+  },
+  "river-dock": {
+    "width": 430,
+    "height": 308
+  },
+  "oak-tree": {
+    "width": 417,
+    "height": 455
+  },
+  "oak-cluster": {
+    "width": 490,
+    "height": 428
+  },
+  "pine-tree": {
+    "width": 268,
+    "height": 472
+  },
+  "pine-cluster": {
+    "width": 408,
+    "height": 464
+  },
+  "city-park": {
+    "width": 512,
+    "height": 316
+  },
+  "flowering-bushes": {
+    "width": 436,
+    "height": 326
+  },
+  "hedge-straight": {
+    "width": 412,
+    "height": 280
+  },
+  "hedge-corner": {
+    "width": 345,
+    "height": 345
+  },
+  "road-cobble-straight": {
+    "width": 512,
+    "height": 319
+  },
+  "road-cobble-curve": {
+    "width": 365,
+    "height": 346
+  },
+  "road-cobble-cross": {
+    "width": 468,
+    "height": 293
+  },
+  "alley-dirt": {
+    "width": 446,
+    "height": 279
+  },
+  "horse-cart": {
+    "width": 459,
+    "height": 358
+  },
+  "barrels-crates": {
+    "width": 400,
+    "height": 298
+  },
+  "stone-statue": {
+    "width": 304,
+    "height": 409
+  },
+  "street-lantern": {
+    "width": 278,
+    "height": 401
+  },
+  "mud-cottage": {
+    "width": 419,
+    "height": 391
+  },
+  "timber-farmhouse": {
+    "width": 457,
+    "height": 410
+  },
+  "shepherd-cottage": {
+    "width": 409,
+    "height": 390
+  },
+  "fisherman-hut": {
+    "width": 379,
+    "height": 414
+  },
+  "village-tavern": {
+    "width": 445,
+    "height": 398
+  },
+  "elder-hall": {
+    "width": 498,
+    "height": 450
+  },
+  "stone-millhouse": {
+    "width": 479,
+    "height": 440
+  },
+  "wooden-granary": {
+    "width": 285,
+    "height": 389
+  },
+  "wooden-barn": {
+    "width": 509,
+    "height": 440
+  },
+  "chicken-coop": {
+    "width": 406,
+    "height": 379
+  },
+  "pigsty-pen": {
+    "width": 471,
+    "height": 340
+  },
+  "hay-shed": {
+    "width": 409,
+    "height": 400
+  },
+  "village-smithy": {
+    "width": 434,
+    "height": 461
+  },
+  "herbalist-cottage": {
+    "width": 454,
+    "height": 427
+  },
+  "wooden-chapel": {
+    "width": 386,
+    "height": 439
+  },
+  "wooden-footbridge": {
+    "width": 362,
+    "height": 258
+  },
+  "wheat-field": {
+    "width": 472,
+    "height": 349
+  },
+  "vegetable-garden": {
+    "width": 469,
+    "height": 280
+  },
+  "pumpkin-patch": {
+    "width": 469,
+    "height": 295
+  },
+  "fruit-orchard": {
+    "width": 475,
+    "height": 427
+  },
+  "wood-fence-straight": {
+    "width": 399,
+    "height": 344
+  },
+  "wood-fence-corner": {
+    "width": 454,
+    "height": 269
+  },
+  "farm-gate": {
+    "width": 451,
+    "height": 296
+  },
+  "mossy-stone-wall": {
+    "width": 426,
+    "height": 320
+  },
+  "scarecrow": {
+    "width": 306,
+    "height": 421
+  },
+  "haystacks": {
+    "width": 465,
+    "height": 366
+  },
+  "firewood-pile": {
+    "width": 424,
+    "height": 271
+  },
+  "village-well": {
+    "width": 316,
+    "height": 408
+  },
+  "campfire-pot": {
+    "width": 420,
+    "height": 357
+  },
+  "clothesline": {
+    "width": 418,
+    "height": 394
+  },
+  "wooden-rowboat": {
+    "width": 463,
+    "height": 271
+  },
+  "roadside-shrine": {
+    "width": 386,
+    "height": 404
+  }
+}

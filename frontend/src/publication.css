@@ -1,0 +1,68 @@
+.publication-dialog { width: min(43rem, 94vw); max-height: 90dvh; overflow: auto; }
+.publication-dialog > header, .publication-links li, .publication-row {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .6rem;
+}
+.publication-dialog > header { justify-content: space-between; margin-block-end: .7rem; }
+.publication-dialog fieldset { display: grid; gap: .55rem; min-inline-size: 0; padding: 0; border: 0; }
+.publication-row { align-items: end; }
+.publication-row label { flex: 1 1 6rem; min-width: 0; }
+.publication-dialog .publication-check, .world-form .publication-check { display: flex; flex-direction: row; gap: .45rem; align-items: center; }
+.publication-check input[type="checkbox"] { width: auto; }
+.publication-links { list-style: none; padding: 0; }
+.publication-links li { padding-block: .5rem; }
+.publication-links strong { min-width: min(100%, 9rem); }
+
+.reader-portal {
+  --reader-bg: #f5efe3; --reader-panel: #fffaf0; --reader-ink: #30251e; --reader-muted: #685444;
+  --reader-border: #d4c2a5; --reader-accent: #75431f;
+  height: 100dvh; overflow: auto; color: var(--reader-ink); font-family: Vazirmatn, sans-serif;
+}
+.reader-portal[data-theme="dark"] {
+  --reader-bg: #1b1714; --reader-panel: #271f19; --reader-ink: #f4e5cb; --reader-muted: #ceb79c;
+  --reader-border: #674f3a; --reader-accent: #efb878; color-scheme: dark;
+}
+.reader-toolbar { display: flex; gap: .75rem; padding: .85rem clamp(1rem, 4vw, 3rem); align-items: center;
+  justify-content: space-between; border-width: 0 0 1px; }
+.reader-brand, .reader-search, .reader-tabs, .reader-map-actions, .reader-map-popover { display: flex; gap: .55rem; align-items: center; }
+.reader-brand { color: var(--reader-accent); }
+.reader-search { flex: 0 1 21rem; }
+.reader-portal input, .reader-portal select, .reader-portal button {
+  border-radius: .4rem;
+  padding: .35rem .65rem; font: inherit;
+}
+.reader-portal :is(input, select, button):not(.reader-tabs button[aria-current]) {
+  color: inherit; background: var(--reader-panel); border: 1px solid var(--reader-border);
+}
+.reader-portal input, .reader-portal select { min-width: 0; }
+.reader-portal button { cursor: pointer; }
+.reader-portal button:not([aria-current]):hover { color: var(--reader-accent); border-color: var(--reader-accent); }
+.reader-portal button:disabled { opacity: .5; cursor: default; }
+.reader-portal :focus-visible { outline: 2px solid var(--reader-accent); outline-offset: 2px; }
+.reader-gate { max-width: min(28rem, 92%); margin: min(12vh, 7rem) auto; display: grid; gap: .9rem;
+  padding: 1.4rem; border-radius: .75rem; }
+.reader-portal label { font-size: .88rem; }
+.reader-gate label, .reader-shield label { display: grid; gap: .25rem; }
+.reader-title, .reader-shield, .reader-tabs, .reader-content { width: min(68rem, 92vw); margin-inline: auto; }
+.reader-title h1 { font-family: "Noto Naskh Arabic", serif; font-size: clamp(2rem, 5vw, 3.5rem); margin-block: 1.2rem .4rem; }
+.reader-shield { margin-block: .75rem; border: 1px solid var(--reader-border); border-radius: .5rem; padding: .65rem .85rem; }
+.reader-shield summary { cursor: pointer; color: var(--reader-accent); }
+.reader-shield form { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; margin-block-start: .65rem; }
+.reader-tabs { overflow: auto; padding-block: .5rem; }
+.reader-tabs button { white-space: nowrap; }
+.reader-content { padding-block: .8rem 3rem; }
+.reader-index, .reader-timeline { padding-inline-start: 1.25rem; }
+.reader-index li, .reader-timeline li { margin-block: .55rem; }
+.reader-timeline small { margin-inline-start: .75rem; color: var(--reader-muted); }
+.reader-detail { max-width: 54rem; margin-inline: auto;
+  padding: clamp(.85rem, 3vw, 2rem); border-radius: .7rem; }
+.reader-detail .connected-reader .tiptap { font-family: "Noto Naskh Arabic", serif; font-size: 1.22rem; line-height: 2; color: inherit; }
+.reader-detail .entity-mention { color: var(--reader-accent); }
+.reader-map { display: grid; gap: .55rem; }
+.reader-map svg[viewBox] { width: 100%; height: min(55vh, 31rem); border-radius: .5rem; touch-action: none; background: var(--reader-bg); }
+.reader-map [data-marker] { cursor: pointer; }
+.reader-map-popover { flex-wrap: wrap; border: 1px solid var(--reader-border); padding: .6rem; border-radius: .5rem; }
+@media (max-width: 38rem) {
+  .reader-toolbar { flex-wrap: wrap; }
+  .reader-search { flex-basis: 100%; order: 2; }
+  .reader-search input { flex: 1; }
+}

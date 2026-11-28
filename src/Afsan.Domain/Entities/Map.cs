@@ -1,0 +1,2 @@
+namespace Afsan.Domain.Entities;
+public sealed class Map { public Guid Id { get; set; } public byte[] Version { get; set; } = []; public Guid? UserId { get; set; } public Guid? WorldId { get; set; } public string Title { get; set; } = ""; public string MapJson { get; set; } = "{}"; public string? ThumbnailUrl { get; set; } public int Width { get; set; } public int Height { get; set; } public bool IsTemplate { get; set; } public DateTimeOffset CreatedAt { get; set; } public DateTimeOffset UpdatedAt { get; set; } }

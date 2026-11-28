@@ -1,0 +1,11 @@
+---
+description: Keep application confirmations, alerts, and prompts inside Afsan
+alwaysApply: true
+---
+
+# In-app dialogs
+
+- Never call browser `alert`, `confirm`, or `prompt`, including through global aliases. Do not use browser-managed unload prompts.
+- Reuse `useActionDialog` for confirmations and notices that require acknowledgement. Use an app dialog or inline form for input, and inline status for routine feedback.
+- Give dialogs an accessible title, specific action buttons, and copy in the application's language. Default focus to Cancel for confirmations. Escape cancels.
+- Wait for explicit approval before a destructive action or discarding unsaved work. Cancel leaves the user's data and current view in place.

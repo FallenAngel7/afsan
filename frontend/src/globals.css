@@ -1,0 +1,208 @@
+/* Afsan surface and lighting tokens. Themes can override these on their shell. */
+@layer components {
+  :root {
+    --bg-canvas: #080a0f; --bg-sidebar: #0f1219; --bg-surface: #141824; --bg-surface-elevated: #1b202e;
+    --text-primary: #f8fafc; --text-muted: #94a3b8; --text-on-accent: #14110b;
+    --border-subtle: #ffffff1a; --border-accent: #e5b56759;
+    --accent-primary: #e5b567; --accent-primary-hover: #d1963e; --accent-secondary: #38bdf8; --accent-glow-rgb: 229, 181, 103;
+  }
+  :root[data-theme="parchment"] {
+    --bg-canvas: #ebe5d8; --bg-sidebar: #e5ddcf; --bg-surface: #f6f2e9; --bg-surface-elevated: #fffbf4;
+    --text-primary: #1f1a14; --text-muted: #5c5244; --text-on-accent: #fff;
+    --border-subtle: #53391930; --border-accent: #b5762266;
+    --accent-primary: #b57622; --accent-primary-hover: #8f5914; --accent-secondary: #2d6a4f; --accent-glow-rgb: 181, 118, 34;
+  }
+  :root[data-theme="astral"] {
+    --bg-canvas: #070913; --bg-sidebar: #0c1020; --bg-surface: #111626; --bg-surface-elevated: #1b2035;
+    --text-primary: #eef2ff; --text-muted: #8b95b3; --text-on-accent: #fff;
+    --border-subtle: #ffffff1a; --border-accent: #7c6aef66;
+    --accent-primary: #7c6aef; --accent-primary-hover: #5b47d6; --accent-secondary: #38bdf8; --accent-glow-rgb: 124, 106, 239;
+  }
+  :root[data-theme="elderwood"] {
+    --bg-canvas: #080d0b; --bg-sidebar: #0d1511; --bg-surface: #121c18; --bg-surface-elevated: #1b2922;
+    --text-primary: #ecfdf5; --text-muted: #869e94; --text-on-accent: #fff;
+    --border-subtle: #ffffff1a; --border-accent: #d9774266;
+    --accent-primary: #d97742; --accent-primary-hover: #b85a28; --accent-secondary: #34d399; --accent-glow-rgb: 217, 119, 66;
+  }
+  :root[data-theme="scriptorium"] {
+    --bg-canvas: #0b070a; --bg-sidebar: #130d12; --bg-surface: #181117; --bg-surface-elevated: #271c25;
+    --text-primary: #faf5f7; --text-muted: #a38f99; --text-on-accent: #fff;
+    --border-subtle: #ffffff1a; --border-accent: #e14d6466;
+    --accent-primary: #e14d64; --accent-primary-hover: #be3248; --accent-secondary: #e8c589; --accent-glow-rgb: 225, 77, 100;
+  }
+  :root {
+    --afsan-canvas: var(--bg-canvas);
+    --afsan-ambient: rgba(var(--accent-glow-rgb), .08);
+    --afsan-glass-start: var(--bg-surface-elevated); --afsan-glass-mid: var(--bg-surface); --afsan-glass-end: var(--bg-sidebar);
+    --afsan-sidebar-fill: var(--bg-sidebar); --afsan-line: var(--border-subtle); --afsan-sidebar-line: var(--border-subtle);
+    --afsan-hairline: rgba(255, 255, 255, .1);
+    --afsan-amber-hairline: rgba(var(--accent-glow-rgb), .45); --afsan-amber-line: rgba(var(--accent-glow-rgb), .2); --afsan-amber-hover: rgba(var(--accent-glow-rgb), .5);
+    --afsan-bloom: rgba(var(--accent-glow-rgb), .18); --afsan-indigo-shade: color-mix(in srgb, var(--accent-secondary) 10%, transparent);
+    --afsan-glow: rgba(var(--accent-glow-rgb), .28); --afsan-card-aura: rgba(var(--accent-glow-rgb), .32);
+    --afsan-depth: 0 16px 40px -12px rgb(0 0 0 / 45%), 0 4px 12px rgb(0 0 0 / 20%);
+    --afsan-row-hover: color-mix(in srgb, var(--accent-primary) 8%, var(--bg-surface-elevated)); --afsan-row-accent: rgba(var(--accent-glow-rgb), .7);
+    --afsan-secondary-fill: color-mix(in srgb, var(--text-primary) 4%, transparent); --afsan-secondary-hover: rgba(var(--accent-glow-rgb), .08); --afsan-secondary-line: var(--border-accent);
+    --afsan-nav-fill: rgba(var(--accent-glow-rgb), .15); --afsan-nav-ink: var(--accent-primary);
+    --afsan-gold-start: var(--accent-primary); --afsan-gold-end: var(--accent-primary-hover); --afsan-gold-ink: var(--text-on-accent);
+    --afsan-button-glow: rgba(var(--accent-glow-rgb), .45); --afsan-button-glow-hover: rgba(var(--accent-glow-rgb), .65);
+    --afsan-thumb-ring: #ffffff26; --afsan-thumb-vignette: linear-gradient(to top, #0007, transparent 55%, #00000026); --afsan-blur: 12px;
+  }
+
+  :where(.reader-portal[data-theme="light"]) {
+    --afsan-canvas: #e9e7e1;
+    --afsan-ambient: #b2782917;
+    --afsan-glass-start: #fffcf7f2;
+    --afsan-glass-mid: #f8f4ebf2;
+    --afsan-glass-end: #ede7dcf2;
+    --afsan-sidebar-fill: #f0ebe3e6;
+    --afsan-line: #53391930;
+    --afsan-sidebar-line: #53391925;
+    --afsan-hairline: #ffffffc0;
+    --afsan-amber-hairline: #9c601066;
+    --afsan-amber-line: #98602144;
+    --afsan-amber-hover: #98602188;
+    --afsan-bloom: #d59b4224;
+    --afsan-indigo-shade: rgb(56 78 130 / 6%);
+    --afsan-glow: #a7682333;
+    --afsan-card-aura: rgb(167 104 35 / 22%);
+    --afsan-depth: 0 16px 40px -12px rgb(56 42 35 / 24%), 0 4px 12px rgb(56 42 35 / 10%);
+    --afsan-row-accent: #98602188;
+    --afsan-row-hover: #f1e7d6;
+    --afsan-secondary-fill: #fff8;
+    --afsan-secondary-hover: #af712018;
+    --afsan-secondary-line: #98602166;
+    --afsan-nav-fill: #af712025;
+    --afsan-nav-ink: #75431f;
+  }
+
+  .afsan-ambient-bg,
+  :where(.studio, .reader-portal) {
+    background: radial-gradient(ellipse at top, var(--afsan-ambient), transparent 55%), var(--afsan-canvas);
+  }
+
+  .afsan-glass-panel,
+  :where(.topbar, dialog, .command-palette, .board-toolbar, .board-toolbar-tools) {
+    background: linear-gradient(135deg, var(--afsan-glass-start), var(--afsan-glass-mid), var(--afsan-glass-end));
+    backdrop-filter: blur(var(--afsan-blur));
+    border: 1px solid var(--afsan-line);
+    box-shadow: inset 0 1px 0 var(--afsan-hairline), var(--afsan-depth);
+  }
+
+  .afsan-sidebar,
+  :where(.tool-dock, .inspector, .world-navigation, .story-chapter-rail, .story-context-dock) {
+    background: var(--afsan-sidebar-fill);
+    backdrop-filter: blur(var(--afsan-blur));
+    border-color: var(--afsan-sidebar-line);
+  }
+
+  .afsan-card {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    background: linear-gradient(145deg, var(--afsan-glass-start), var(--afsan-glass-mid), var(--afsan-glass-end));
+    border: 1px solid var(--afsan-amber-line);
+    box-shadow: inset 0 1px 0 var(--afsan-hairline), var(--afsan-depth);
+    transition: transform 200ms, border-color 200ms, box-shadow 200ms;
+  }
+
+  .afsan-card::before,
+  .afsan-card::after,
+  .afsan-thumb::after {
+    content: "";
+    position: absolute;
+    pointer-events: none;
+  }
+
+  .afsan-card::before {
+    inset: 0 0 auto;
+    height: 1px;
+    z-index: 2;
+    background: linear-gradient(90deg, transparent, var(--afsan-amber-hairline), transparent);
+  }
+
+  .afsan-card::after {
+    inset: 0;
+    z-index: -1;
+    background: radial-gradient(circle at 85% 0%, var(--afsan-bloom), transparent 55%),
+      radial-gradient(circle at 0% 100%, var(--afsan-indigo-shade), transparent 50%);
+  }
+
+  .afsan-card:is(:hover, :focus-within) {
+    transform: translateY(-2px);
+    border-color: var(--afsan-amber-hover);
+    box-shadow: inset 0 1px 0 var(--afsan-hairline), 0 0 28px -8px var(--afsan-card-aura), var(--afsan-depth);
+  }
+
+  .afsan-row {
+    --afsan-row-start: var(--afsan-glass-start);
+    background: linear-gradient(to left, var(--afsan-row-start), var(--afsan-glass-mid), var(--afsan-glass-end));
+    border: 1px solid var(--afsan-line);
+    box-shadow: inset 0 1px 0 var(--afsan-hairline), var(--afsan-depth);
+    transition: border-color 200ms;
+  }
+
+  .afsan-row:is(:hover, :focus-within) {
+    --afsan-row-start: var(--afsan-row-hover);
+    border-color: var(--afsan-secondary-line);
+    border-right-color: var(--afsan-row-accent);
+  }
+
+  :is(.afsan-btn-primary, .primary-button) {
+    background: linear-gradient(var(--afsan-gold-start), var(--afsan-gold-end));
+    color: var(--afsan-gold-ink);
+    border: 1px solid transparent;
+    font-weight: 600;
+    box-shadow: inset 0 1px #fff6, 0 0 18px -3px var(--afsan-button-glow);
+    transition: filter 200ms, box-shadow 200ms;
+  }
+
+  :is(.afsan-btn-primary, .primary-button):not(:disabled, [aria-disabled="true"], [data-destructive="true"]):hover {
+    filter: brightness(1.1);
+    box-shadow: inset 0 1px #fff8, 0 0 24px -2px var(--afsan-button-glow-hover);
+  }
+
+  :is(.afsan-btn-secondary, .secondary-button) {
+    background: var(--afsan-secondary-fill);
+    border: 1px solid var(--afsan-line);
+    transition: background-color 200ms, border-color 200ms;
+  }
+
+  :is(.afsan-btn-secondary, .secondary-button):not(:disabled, [aria-disabled="true"]):hover {
+    background: var(--afsan-secondary-hover);
+    border-color: var(--afsan-secondary-line);
+  }
+
+  :where(.app-nav a, .dock-button, .library-icon-button) {
+    color: var(--muted);
+    border: 1px solid transparent;
+  }
+
+  .afsan-nav-active,
+  :where(.app-nav a[aria-current="page"], .dock-button[aria-pressed="true"],
+    .dock-illustrate[aria-expanded="true"], .world-navigation a[aria-current="page"], .reader-tabs button[aria-current],
+    .library-icon-button[aria-pressed="true"], .library-icon-button[data-highlighted]:not(:disabled)) {
+    background: var(--afsan-nav-fill);
+    border: 1px solid var(--afsan-secondary-line);
+    color: var(--afsan-nav-ink);
+    box-shadow: 0 0 14px var(--afsan-glow);
+  }
+
+  .afsan-thumb {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .afsan-thumb::after {
+    inset: 0;
+    border-radius: inherit;
+    background: var(--afsan-thumb-vignette);
+    box-shadow: inset 0 0 0 1px var(--afsan-thumb-ring), inset 0 1px 10px #0005;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .afsan-card, .afsan-row, :is(.afsan-btn-primary, .afsan-btn-secondary, .primary-button, .secondary-button) {
+      transition: none;
+    }
+    .afsan-card:is(:hover, :focus-within) { transform: none; }
+  }
+}

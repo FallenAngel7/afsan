@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <g stroke="#2b2118" stroke-width="1.05" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M4 57q8-3 17-1m3 2 15-1m5 1 13-2M13 60l5-1m29 1 6-1" fill="none" stroke-width=".55" opacity=".8"/>
+    <path d="M3 21 58 14l3 6-3 6-55 7Z" fill="#e5d3a7"/>
+    <path d="M3 28l58-8-3 6-55 8Z" fill="#807263"/>
+    <g transform="translate(2 27) scale(0.91)">
+<path d="M4 31v-7q0-9 8-12 8 3 8 12v7H4Zm5 0v-7q0-5 3-7 3 2 3 7v7Z" fill="#b7a589" fill-rule="evenodd"/>
+    <path d="m6 22 3 1m6 0 4-2m-13-3 3 2m6-1 3-2m-7-3 1 3m-7 10h3m8 0h3" fill="none" stroke-width=".55" opacity=".8"/>
+</g><g transform="translate(18 25) scale(0.91)">
+<path d="M4 31v-7q0-9 8-12 8 3 8 12v7H4Zm5 0v-7q0-5 3-7 3 2 3 7v7Z" fill="#b7a589" fill-rule="evenodd"/>
+    <path d="m6 22 3 1m6 0 4-2m-13-3 3 2m6-1 3-2m-7-3 1 3m-7 10h3m8 0h3" fill="none" stroke-width=".55" opacity=".8"/>
+</g><g transform="translate(34 23) scale(0.91)">
+<path d="M4 31v-7q0-9 8-12 8 3 8 12v7H4Zm5 0v-7q0-5 3-7 3 2 3 7v7Z" fill="#b7a589" fill-rule="evenodd"/>
+    <path d="m6 22 3 1m6 0 4-2m-13-3 3 2m6-1 3-2m-7-3 1 3m-7 10h3m8 0h3" fill="none" stroke-width=".55" opacity=".8"/>
+</g><path d="m49 27 8-2v27l-8 1Z" fill="#b7a589"/>
+    <path d="m6 24 51-7m-5 15 4-1m-4 7 4-1m-4 7 4-1M7 32l1 5m15-7 1 5m15-7 1 5" fill="none" stroke-width=".55" opacity=".8"/>
+  </g>
+</svg>

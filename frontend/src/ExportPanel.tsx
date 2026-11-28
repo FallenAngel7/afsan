@@ -1,0 +1,13 @@
+import { useAccount } from './account';
+import { Download, X } from 'lucide-react';
+import { useRef, useState } from 'react';
+import type { ExportOptions } from './exportPolicy';
+import { guestPlan } from './exportPolicy';
+export default function ExportPanel({run,disabled}:{run:(options:ExportOptions)=>Promise<void>;disabled:boolean}) {
+ const account=useAccount();const plan=account.plan??guestPlan;
+ const dialog=useRef<HTMLDialogElement>(null);
+ const [busy,setBusy]=useState(false),[message,setMessage]=useState('');
+ const [options,setOptions]=useState<ExportOptions>({format:'PNG',longEdge:2048,grid:'none',gridSize:60});
+ return <div className="export-area"><button className="primary-button header-export" onClick={()=>dialog.current?.showModal()} aria-haspopup="dialog" aria-label="خروجی" title="خروجی"><Download size={15}/><span>خروجی</span></button><dialog ref={dialog} className="export-panel" aria-labelledby="export-title"><button className="icon-button close-panel" aria-label="بستن خروجی" onClick={()=>dialog.current?.close()}><X size={17}/></button><h2 id="export-title">خروجی نقشه</h2><p>{account.plan?`${account.plan.nameFa} · ${account.plan.maxResolution.toLocaleString('fa-IR')} پیکسل`:"نسخهٔ رایگان · تا ۲۰۴۸ پیکسل · با نشان افسان"}</p><label>قالب<select value={options.format} onChange={e=>setOptions({...options,format:e.target.value as ExportOptions['format']})}><option>PNG</option><option>JPG</option><option>PDF</option></select></label><label>ضلع بزرگ تصویر<select value={options.longEdge} onChange={e=>setOptions({...options,longEdge:Number(e.target.value)})}><option value="1200">۱۲۰۰ پیکسل</option><option value="2048">۲۰۴۸ پیکسل</option>{[4096,8192].filter(n=>n<=(account.plan?.maxResolution??2048)).map(n=><option key={n} value={n}>{n.toLocaleString('fa-IR')} پیکسل</option>)}</select></label><label>شبکه<select value={options.grid} onChange={e=>setOptions({...options,grid:e.target.value as ExportOptions['grid']})}><option value="none">بدون شبکه</option><option value="square" disabled={!plan.allowGrid}>مربعی · طرح حرفه‌ای</option><option value="hex" disabled={!plan.allowGrid}>شش‌ضلعی · طرح حرفه‌ای</option></select></label>{options.format==='PDF'&&<p>PDF تصویری با اندازهٔ چاپ ۳۰۰ DPI، رنگ RGB</p>}<button className="primary-button" disabled={busy||disabled} onClick={async()=>{setBusy(true);setMessage('');try{await run(options);setMessage('فایل آماده و دانلود شد.');}catch(error){setMessage(error instanceof Error?error.message:'ساخت خروجی ناموفق بود.');}finally{setBusy(false);}}}>{busy?'در حال ساخت…':'دانلود فایل'}</button><p role="status">{message}</p></dialog></div>;
+}
+
